@@ -12,3 +12,24 @@ venv/
 
 # Python cache
 __pycache__/
+
+# secret keys
+.env
+
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS-specific files
+.DS_Store
+
+# Large Data Files (DO NOT UPLOAD THESE)
+release_train_patients
+release_test_patients
+release_validate_patients
+
+# Generated Artifacts (optional, but good practice to ignore)
+symptom_embeddings.joblib
